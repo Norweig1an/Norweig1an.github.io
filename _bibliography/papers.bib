@@ -48,10 +48,11 @@
       abstract={In contact-rich manipulation, visual observations primarily guide motion in free space, whereas tactile observations become particularly informative during contact. However, standard Transformer-based visuo-tactile policies typically rely on either token concatenation or learnable gating. These approaches lack explicit contact-aware priors, making it difficult to efficiently learn effective cross-modal representations from demonstrations. To address this limitation, we propose CAAT, a lightweight contact-aware framework that explicitly incorporates contact priors through attention scaling and dynamic tactile masking. Specifically, CAAT emphasizes visual information before contact and tactile information during contact. It also suppresses static background tokens by comparing the current tactile observation with a non-contact reference. CAAT can be integrated into commonly used Transformer-based policies without modifying their action decoders. In simulation, integrating CAAT with ACT improves the average success rate by 18.0 percentage points over direct visuo-tactile fusion and by 10.0 percentage points over gated fusion. In real-world experiments using a visuo-tactile UMI platform, CAAT achieves an average success rate of 60.0\% across ACT, Diffusion Policy, and $\pi_0$, outperforming the strongest baseline by an average of 21.1 percentage points. These results demonstrate that explicit contact priors and dynamic tactile masking are effective in improving visuo-tactile policy learning and task performance of diverse policy architectures.},
 }
 
-@misc{chen2026dexmanihumanderivedmanipulabilityguidance,
+@inproceedings{chen2026dexmanihumanderivedmanipulabilityguidance,
       title={DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation},
       author={Xiaoyang Chen* and Shengcheng Luo* and Haoran Guo and Jiaming Jiang and Wanlin Li and Ziyuan Jiao† and Chenxi Xiao†},
-      year={2026},
+      year={2027},
+      booktitle={AAAI Conference on Artificial Intelligence},
       eprint={2608.00554},
       archivePrefix={arXiv},
       primaryClass={cs.RO},
@@ -59,7 +60,7 @@
       bibtex_show={true},
       preview={dexmani.jpg},
       html={https://dexmani.github.io/},
-      abbr={arxiv},
+      abbr={AAAI 2027},
       abstract={Dexterous object rotation is a sequential contact problem: each support, release, and re-contact decision must both produce the desired object motion, and prepare the hand configuration for continued rotation. Existing reinforcement learning methods discover such movement patterns through trial and error on specific robotic hand embodiments, without explicitly accounting for how each contact transition affects the hand's ability to sustain object rotation in subsequent steps. We introduce DexMani, a framework that transfers human demonstrations as contact-conditioned manipulability evolution. This prior captures how successful human contact transitions reshape the object-rotation directions available to the hand. DexMani then learns this manipulability evolution and uses it to guide downstream reinforcement learning, enabling rotation skills to be acquired across robot embodiments with distinct kinematics and active-contact configurations. Across the Shadow Hand, Allegro Hand, and XHand, DexMani achieves the highest success rates in every evaluated setting for both seen and unseen objects. DexMani reaches an average success rate of 57.5\% on LEAP Hand, outperforming other baselines and producing smoother rotatory motions.},
       selected={true},
 }
