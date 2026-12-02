@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper "[DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation](https://dexmani.github.io/)" has been accepted to **AAAI 2027**.
+Our papers "[DexMani: Human-Derived Manipulability Guidance for Dexterous Rotation](https://dexmani.github.io/)" and "[CAAT: Contact-Aware Attention Scaling and Tactile Masking for Data-Efficient Contact-Rich Manipulation](https://mrjiangjm.github.io/caat/)" have been accepted to **AAAI 2027**.
